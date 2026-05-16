@@ -1,5 +1,4 @@
 # --- Project ignore rules ---
-# Smart Parking IoT repository local workspace exclusions
 
 # --- Firmware Binaries ---
 firmware/smart_parking_uno/build/

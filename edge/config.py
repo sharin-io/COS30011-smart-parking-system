@@ -22,6 +22,6 @@ SERIAL_PORT = "/dev/ttyACM0"
 SERIAL_BAUDRATE = 9600
 
 API_CONFIG = {
-    "weather_url": "https://api.weather.example/v1/current",
-    "traffic_url": "https://api.traffic.example/v1/status",
+    "weather_url": "",
+    "traffic_url": "",
 }

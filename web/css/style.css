@@ -1,0 +1,16 @@
+/*
+ * @file style.css
+ * @brief CSS styling for Smart Parking IoT dashboard
+ * @version 1.0.0
+ * @date 2026-05-17
+ * @author Shin Thant Thi Ri
+ * @description Provides the visual layout, responsive grid, and dashboard theme for the PHP frontend.
+ */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fa;
+    color: #1f2937;
+    margin: 0;
+    padding: 0;
+}
